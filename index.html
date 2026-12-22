@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
-<link rel="stylesheet" href="style.css">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Koperasi Mitra Pangan Respon Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
     <header>
@@ -13,10 +14,11 @@
         </a>
         
         <nav>
-            <a href="#">Produk</a>
-            <a href="#">Layanan</a>
-            <a href="#">Mitra</a>
-            <a href="#">Tentang Kami</a>
+            <a href="index.html" class="active">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="layanan.html">Layanan</a>
+            <a href="kemitraan.html">Mitra</a>
+            <a href="tentang-kami.html">Tentang Kami</a>
         </nav>      
         
             <!-- <div class="right-nav">
@@ -34,7 +36,7 @@
                     </span>
                 </h1>      
                 <div class="hero-actions">
-                    <a href="">Mengenal KMPRI</a>
+                    <a href="tentang-kami.html">Mengenal KMPRI</a>
                 </div>                          
             </div>
         </section>
@@ -45,15 +47,15 @@
                 <article class="card">
                     <img src="Assets/shutterstock_2276981007-scaled.jpg" alt="Agreement">
                     <h3>Jaringan Kemitraan</h3>
-                    <p>Deskripsi singkat...</p>
-                    <a href="...">Baca selengkapnya</a>
+                    <p>Kolaborasi strategis bersama produsen lokal, petani, peternak, dan mitra industri pangan nasional.</p>
+                    <a href="kemitraan.html">Baca selengkapnya</a>
                 </article>
 
                 <article class="card">
-                    <img src="Assets/jangkauan.jpeg" alt="...">
+                    <img src="Assets/jangkauan.jpeg" alt="Jangkauan Operasional KMPRI">
                     <h3>Jangkauan</h3>
-                    <p>Deskripsi singkat...</p>
-                    <a href="...">Baca selengkapnya</a>
+                    <p>Didukung kantor pusat dan lima gudang operasional di berbagai wilayah strategis Indonesia.</p>
+                    <a href="jangkauan.html">Baca selengkapnya</a>
                 </article>            
 
                 <!-- <article class="card">
@@ -78,22 +80,22 @@
                 <article class="product-card">
                     <img src="Assets/protein.jpg" alt="protein">
                     <h3>Protein</h3>
-                    <p>Deskripsi singkat...</p>
-                    <a href="...">Baca selengkapnya</a>
+                    <p>Telur, daging sapi, daging ayam, susu, ikan, tempe, dan tahu berkualitas segar.</p>
+                    <a href="produk.html#protein">Baca selengkapnya</a>
                 </article>
 
                 <article class="product-card">
                     <img src="Assets/veggies.webp" alt="veggies">
                     <h3>Sayuran</h3>
-                    <p>Deskripsi singkat...</p>
-                    <a href="...">Baca selengkapnya</a>
+                    <p>Aneka sayuran segar hasil panen petani lokal untuk kebutuhan dapur dan gizi.</p>
+                    <a href="produk.html#sayuran">Baca selengkapnya</a>
                 </article>
                 
                 <article class="product-card">
                     <img src="Assets/fruits.jpg" alt="fruits">
                     <h3>Buah-Buahan</h3>
-                    <p>Deskripsi singkat...</p>
-                    <a href="...">Baca selengkapnya</a>
+                    <p>Buah segar pilihan untuk melengkapi kebutuhan nutrisi harian dan program pangan.</p>
+                    <a href="produk.html#buah">Baca selengkapnya</a>
                 </article>
             </div>
 
@@ -103,15 +105,15 @@
                 <article class="service-card">
                     <img src="Assets/teknis.jpeg" alt="teknis">
                     <h3>Layanan Teknis</h3>
-                    <p>Deskripsi singkat...</p>
-                    <a href="...">Baca selengkapnya</a>
+                    <p>Perbaikan cepat, perawatan berkala, inspeksi dapur, dan penanganan kelistrikan.</p>
+                    <a href="layanan.html#teknis">Baca selengkapnya</a>
                 </article>
                 
                 <article class="service-card">
                     <img src="Assets/logistik.jpg" alt="logistik">
                     <h3>Layanan Logistik</h3>
-                    <p>Deskripsi singkat...</p>
-                    <a href="...">Baca selengkapnya</a>
+                    <p>Armada pengiriman terencana dengan dukungan darurat agar pasokan tiba tepat waktu.</p>
+                    <a href="layanan.html#logistik">Baca selengkapnya</a>
                 </article>
             </div>
         </section>
@@ -186,20 +188,30 @@
             <div class="footer-col">
                 <h3>Navigasi</h3>
                 <ul>
-                    <li><a href="#">Beranda</a></li>
-                    <li><a href="#">Produk</a></li>
-                    <li><a href="#">Layanan</a></li>
-                    <li><a href="#">Tentang Kami</a></li>
-                </ul>                
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="produk.html">Produk</a></li>
+                    <li><a href="layanan.html">Layanan</a></li>
+                    <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                </ul>
             </div>
 
-            <div class="footer-bottom">
-                <p>&copy; 2026 Koperasi Mitra Pangan Respon Indonesia</p>
-                <div>
-                    <a href="#">Syarat & Ketentuan</a>
-                    <a href="#">Kebijakan Privasi</a>
-                </div>    
-            </div>                        
+            <div class="footer-col">
+                <h3>Program & Jaringan</h3>
+                <ul>
+                    <li><a href="kemitraan.html">Jaringan Kemitraan</a></li>
+                    <li><a href="jangkauan.html">Jangkauan Operasional</a></li>
+                    <li><a href="layanan.html#teknis">Layanan Teknis</a></li>
+                    <li><a href="layanan.html#logistik">Layanan Logistik</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Koperasi Mitra Pangan Respon Indonesia</p>
+            <div>
+                <a href="#">Syarat & Ketentuan</a>
+                <a href="#">Kebijakan Privasi</a>
+            </div>
         </div>
     </footer>
 
